@@ -11,41 +11,41 @@ This program hopes to fix that by letting Steam itself start the game, and then 
 ## Quickstart
 
 1. Install `proton-deez`:
-  ```sh
-  cargo install --git https://github.com/veeenu/proton-deez
-  ```
-  Make sure that `cargo` installs the binary somewhere on your `$PATH`.
+    ```sh
+    cargo install --git https://github.com/veeenu/proton-deez
+    ```
+    Make sure that `cargo` installs the binary somewhere on your `$PATH`.
 2. Create the configuration for your game:
-  ```sh
-  cat >proton-deez.toml <<END
-  # This is an exhaustive example configuration.
+    ```sh
+    cat >proton-deez.toml <<END
+    # This is an exhaustive example configuration.
 
-  # Dark Souls III Practice Tool
-  [game."DarkSoulsIII"]
-  app_id = 374320
-  exec = ["DarkSoulsIII.exe"]
-  cwd = "/home/andrea/Games/Patches/DARK SOULS III 1.08/Game"
+    # Dark Souls III Practice Tool
+    [game."DarkSoulsIII"]
+    app_id = 374320
+    exec = ["DarkSoulsIII.exe"]
+    cwd = "/home/andrea/Games/Patches/DARK SOULS III 1.08/Game"
 
-  [game."DarkSoulsIII".env]
-  DOLL_SKIP = "consistent"
-  WINEDLLOVERRIDES="dinput8=n,b"
+    [game."DarkSoulsIII".env]
+    DOLL_SKIP = "consistent"
+    WINEDLLOVERRIDES="dinput8=n,b"
 
-  # Dark Souls III Archipelago
-  [game."DarkSoulsIIIArchipelago"]
-  app_id = 374320
-  exec = ["modengine2_launcher.exe", "-t", "ds3", "-p", "./DarkSoulsIII.exe", "-c", "./config_darksouls3.toml"]
-  cwd = "/home/andrea/Games/Patches/DARK SOULS III 1.15-archipelago/Game"
-  END
-  ```
+    # Dark Souls III Archipelago
+    [game."DarkSoulsIIIArchipelago"]
+    app_id = 374320
+    exec = ["modengine2_launcher.exe", "-t", "ds3", "-p", "./DarkSoulsIII.exe", "-c", "./config_darksouls3.toml"]
+    cwd = "/home/andrea/Games/Patches/DARK SOULS III 1.15-archipelago/Game"
+    END
+    ```
 3. Set your [game launch options](https://help.steampowered.com/en/faqs/view/7D01-D2DD-D75E-2955) to:
-  ```
-  proton-deez %command%
-  ```
-  Note that, with this, if you start the game by clicking "Play" on Steam, `proton-deez` will just pass it through and make no modifications. You should also be able to keep whichever other wrapper you want, such as mangohud or gamescope, just make sure `proton-deez` is the outermost wrapper and `%command%` is last.
+    ```
+    proton-deez %command%
+    ```
+    Note that, with this, if you start the game by clicking "Play" on Steam, `proton-deez` will just pass it through and make no modifications. You should also be able to keep whichever other wrapper you want, such as mangohud or gamescope, just make sure `proton-deez` is the outermost wrapper and `%command%` is last.
 4. Run `proton-deez`, telling it what configuration and game you want to run.
-  ```sh
-  proton-deez -f proton-deez.toml DarkSoulsIIIArchipelago
-  ```
+    ```sh
+    proton-deez -f proton-deez.toml DarkSoulsIIIArchipelago
+    ```
 
 ## How does it work?
 
