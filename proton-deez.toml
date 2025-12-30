@@ -1,0 +1,13 @@
+[game."DarkSoulsIII"]
+app_id = 374320
+exec = ["DarkSoulsIII.exe"]
+cwd = "/home/andrea/Games/Patches/DARK SOULS III 1.08/Game"
+
+[game."DarkSoulsIII".env]
+DOLL_SKIP = "consistent"
+WINEDLLOVERRIDES="dinput8=n,b"
+
+[game."DarkSoulsIIIArchipelago"]
+app_id = 374320
+exec = ["modengine2_launcher.exe", "-t", "ds3", "-p", "./DarkSoulsIII.exe", "-c", "./config_darksouls3.toml"]
+cwd = "/home/andrea/Games/Patches/DARK SOULS III 1.15-archipelago/Game"
