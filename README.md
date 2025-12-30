@@ -2,7 +2,7 @@ Proton _what_?
 
 # proton-deez
 
-A Steam wrapper for modifying how games are run via Proton.
+A Steam wrapper for easily running mods in Proton.
 
 On Steam with Proton, it is exceedingly difficult to run different programs and mods, or even adding one-shot environment variables, while preserving most of the magic that Proton does to make games run correctly. As a result, running mods or different patches of a game is an exercise in frustration management.
 
